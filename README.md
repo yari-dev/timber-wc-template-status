@@ -1,4 +1,4 @@
-# Timber Template Status for WooCommerce
+# Timber Template Status for WooCommerce Plugin
 
 Shows your Twig (Timber) WooCommerce template overrides on the WooCommerce status page (WooCommerce > Status > Templates), with the same `@version` checks that WooCommerce runs on classic PHP overrides.
 
